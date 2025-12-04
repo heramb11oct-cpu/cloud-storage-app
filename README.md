@@ -139,9 +139,6 @@ You can deploy this app to:
 
 Make sure to add your environment variables in the deployment platform.
 
-## License
-
-MIT
 
 ## Author
 
